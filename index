@@ -1,0 +1,1108 @@
+const vocabularyData = {
+  "Clothes & Fashion": [
+    {
+      word: "Dress code",
+      synonyms: ["Dress regulations", "attire requirements"],
+      translation: "Дресс-код / правила одежды",
+      example: "Strict dress codes are becoming less common in modern corporate offices."
+    },
+    {
+      word: "Fashion statement",
+      synonyms: ["Style expression", "personal style manifesto", "bold look"],
+      translation: "Заявление о стиле / модное утверждение",
+      example: "Wearing bright neon colors to the interview was definitely a bold fashion statement."
+    },
+    {
+      word: "Fast fashion",
+      synonyms: ["«Быстрая мода» (дешевая трендовая одежда)"],
+      translation: "«Быстрая мода»",
+      example: "The fast fashion industry contributes significantly to global water pollution."
+    },
+    {
+      word: "Status symbol",
+      synonyms: ["Prestige marker", "symbol of wealth", "luxury badge"],
+      translation: "Символ статуса / положения в обществе",
+      example: "Designer handbags have long served as a status symbol among affluent consumers."
+    },
+    {
+      word: "Custom-made clothing",
+      synonyms: ["Tailor-made attire", "made-to-measure apparel"],
+      translation: "Одежда, сшитая на заказ",
+      example: "Bespoke clothing offers a perfect fit that mass-produced clothes cannot match."
+    },
+    {
+      word: "Wardrobe staple",
+      synonyms: ["Essential garment", "wardrobe basic", "timeless piece"],
+      translation: "Базовая вещь гардероба",
+      example: "A classic white shirt is a timeless wardrobe staple for any professional."
+    },
+    {
+      word: "Personal style",
+      synonyms: ["Individual aesthetic", "signature look"],
+      translation: "Индивидуальный стиль",
+      example: "Developing a personal style is more important than blindly following short-lived trends."
+    },
+    {
+      word: "Casual wear",
+      synonyms: ["Informal attire", "everyday clothing", "relaxed wear"],
+      translation: "Повседневная одежда",
+      example: "On Fridays, employees are allowed to wear smart casual wear to the office."
+    },
+    {
+      word: "Formal attire",
+      synonyms: ["Official dress", "business wear"],
+      translation: "Официальный / вечерний наряд",
+      example: "The gala evening requires all guests to arrive in full formal attire."
+    },
+    {
+      word: "Textile waste",
+      synonyms: ["Fabric refuse", "garment waste"],
+      translation: "Текстильные отходы",
+      example: "Recycling old garments is essential to reduce the growing volume of textile waste."
+    },
+    {
+      word: "Fashion icon",
+      synonyms: ["Style influencer", "trendsetter", "style icon"],
+      translation: "Икона стиля",
+      example: "Princess Diana remains a global fashion icon even decades later."
+    },
+    {
+      word: "Designer label",
+      synonyms: ["High-end brand", "luxury label", "couture brand"],
+      translation: "Дизайнерский брендовый бренд",
+      example: "Young people often spend extra money just to buy items with a designer label."
+    },
+    {
+      word: "Vintage clothing",
+      synonyms: ["Retro attire", "period garments"],
+      translation: "Винтажная одежда",
+      example: "Shopping for vintage clothing is both eco-friendly and stylish."
+    },
+    {
+      word: "Passing trend",
+      synonyms: ["Short-lived fashion"],
+      translation: "Переходящий тренд / мимолетная мода",
+      example: "Crocs were once considered a passing trend, but they have retained their popularity."
+    },
+    {
+      word: "Mass production",
+      synonyms: ["Factory manufacturing", "large-scale garment output"],
+      translation: "Массовое фабричное производство",
+      example: "Mass production made stylish clothing affordable for the general public."
+    },
+    {
+      word: "Sense of style",
+      synonyms: ["Fashion awareness", "taste in clothing"],
+      translation: "Чувство стиля",
+      example: "She has an impeccable sense of style and always looks put-together."
+    },
+    {
+      word: "Ethical fashion",
+      synonyms: ["Sustainable fashion", "eco-conscious apparel", "fair-trade clothing"],
+      translation: "Этичная / экологичная мода",
+      example: "Ethical fashion focuses on fair wages for workers and eco-friendly materials."
+    },
+    {
+      word: "Uniformity in dress",
+      synonyms: ["Standardized clothing", "school/work uniform", "dress standardization"],
+      translation: "Однообразие в одежде / униформа",
+      example: "School uniforms promote a sense of equality and eliminate social pressure."
+    },
+    {
+      word: "Self-expression",
+      synonyms: ["Individual expression", "personal identity display"],
+      translation: "Самовыражение",
+      example: "For many teenagers, clothing is a primary medium of self-expression."
+    },
+    {
+      word: "High-street fashion",
+      synonyms: ["Mainstream clothing", "affordable retail fashion"],
+      translation: "Доступная уличная/сетевая мода (Zara, H&M)",
+      example: "High-street fashion allows ordinary people to copy catwalk looks for cheap."
+    }
+  ],
+
+  "Daily Routine & Lifestyle": [
+    {
+      word: "Morning routine",
+      synonyms: ["Morning rituals", "early-day schedule"],
+      translation: "Утренний распорядок дня / ритуалы",
+      example: "A structured morning routine helps set a productive tone for the rest of the day."
+    },
+    {
+      word: "Biological clock",
+      synonyms: ["Circadian rhythm", "internal body clock", "sleep-wake cycle"],
+      translation: "Биологические часы / циркадный ритм",
+      example: "Shift work disrupts the biological clock and negatively impacts overall health."
+    },
+    {
+      word: "Sedentary routine",
+      synonyms: ["Desk-bound routine", "inactive lifestyle", "stationary habit"],
+      translation: "Сидячий / малоподвижный образ жизни",
+      example: "Breaking up a sedentary routine with short walks improves concentration."
+    },
+    {
+      word: "Time management",
+      synonyms: ["Schedule allocation", "temporal efficiency", "time optimization"],
+      translation: "Тайм-менеджмент / управление временем",
+      example: "Effective time management is the key to balancing work and personal life."
+    },
+    {
+      word: "Night owl",
+      synonyms: ["Late-riser", "nocturnal person"],
+      translation: "«Сова» (человек, поздно ложащийся спать)",
+      example: "Being a night owl makes it challenging to adjust to early morning office hours."
+    },
+    {
+      word: "Early bird",
+      synonyms: ["Morning person", "early riser"],
+      translation: "«Жаворонок» (человек, рано встающий)",
+      example: "As an early bird, I accomplish most of my demanding tasks before noon."
+    },
+    {
+      word: "Hectic schedule",
+      synonyms: ["Demanding routine", "overloaded timetable"],
+      translation: "Бешеный / плотный график",
+      example: "Despite my hectic schedule, I always make time for an evening workout."
+    },
+    {
+      word: "Work-life balance",
+      synonyms: ["Career-personal life equilibrium", "life-work harmony"],
+      translation: "Баланс работы и личной жизни",
+      example: "Maintaining a healthy work-life balance prevents long-term occupational burnout."
+    },
+    {
+      word: "Household chores",
+      synonyms: ["Domestic tasks", "household duties", "daily upkeep"],
+      translation: "Домашние дела / заботы по дому",
+      example: "Sharing household chores among family members reduces individual stress."
+    },
+    {
+      word: "Daily commute",
+      synonyms: ["Daily travel to work", "commuting routine"],
+      translation: "Ежедневная поездка на работу / с работы",
+      example: "My daily commute takes over an hour due to heavy morning traffic."
+    },
+    {
+      word: "Procrastination",
+      synonyms: ["Task postponement", "delay tactics", "time-wasting habit"],
+      translation: "Прокрастинация / откладывание дел",
+      example: "Overcoming procrastination requires breaking large projects into smaller steps."
+    },
+    {
+      word: "Peak productivity",
+      synonyms: ["Maximum efficiency hours", "prime working hours", "high-energy period"],
+      translation: "Пик производительности",
+      example: "My peak productivity occurs in the early morning after a hot cup of coffee."
+    },
+    {
+      word: "Quality sleep",
+      synonyms: ["Restful sleep", "uninterrupted sleep"],
+      translation: "Полноценный / качественный сон",
+      example: "Prioritizing quality sleep is crucial for cognitive function and immunity."
+    },
+    {
+      word: "Unwind after work",
+      synonyms: ["Decompress", "relax", "blow off steam"],
+      translation: "Расслабиться / снять стресс после работы",
+      example: "Listening to jazz music is my favorite way to unwind after a tiring day."
+    },
+    {
+      word: "To-do list",
+      synonyms: ["Task list", "action checklist"],
+      translation: "Список дел",
+      example: "Keeping a daily to-do list prevents important tasks from slipping through the cracks."
+    },
+    {
+      word: "Monotonous life",
+      synonyms: ["Repetitive routine", "mundane lifestyle", "humdrum existence"],
+      translation: "Однообразная / рутинная жизнь",
+      example: "To break away from a monotonous life, I decided to take up weekend hiking."
+    },
+    {
+      word: "Flexible schedule",
+      synonyms: ["Adaptable hours", "adjustable timetable"],
+      translation: "Гибкий график",
+      example: "Working remotely allows me to maintain a highly flexible schedule."
+    },
+    {
+      word: "Healthy habit",
+      synonyms: ["Positive routine", "beneficial habit"],
+      translation: "Полезная / здоровая привычка",
+      example: "Drinking a glass of water right after waking up is a simple healthy habit."
+    },
+    {
+      word: "Well-ordered day",
+      synonyms: ["Structured routine", "organized schedule", "methodical day"],
+      translation: "Упорядоченный / организованный день",
+      example: "A well-ordered day helps minimize anxiety and increases daily output."
+    },
+    {
+      word: "Down time",
+      synonyms: ["Rest period", "leisure time", "personal time"],
+      translation: "Время для отдыха / передышка",
+      example: "Everyone needs a bit of down time during the weekend to recharge."
+    }
+  ],
+
+  "Sport & Physical Activity": [
+    {
+      word: "Physical fitness",
+      synonyms: ["Bodily health", "athletic conditioning", "physical stamina"],
+      translation: "Физическая форма / подготовка",
+      example: "Maintaining physical fitness is crucial for preventing chronic health conditions."
+    },
+    {
+      word: "Sedentary lifestyle",
+      synonyms: ["Inactive way of life", "desk-bound routine", "couch-potato habit"],
+      translation: "Малоподвижный образ жизни",
+      example: "A sedentary lifestyle is one of the leading causes of modern cardiovascular problems."
+    },
+    {
+      word: "Sportsmanship",
+      synonyms: ["Fair play", "athletic integrity", "honorable conduct"],
+      translation: "Спортивный дух / честная игра",
+      example: "Respecting your opponent shows true sportsmanship, regardless of the match result."
+    },
+    {
+      word: "High-intensity workout",
+      synonyms: ["Vigorous exercise", "strenuous training", "demanding physical activity"],
+      translation: "Интенсивная тренировка",
+      example: "A high-intensity workout burns more calories in a shorter amount of time."
+    },
+    {
+      word: "Competitive sport",
+      synonyms: ["Organized athletics", "championship sports", "professional competition"],
+      translation: "Соревновательный спорт",
+      example: "Engaging in competitive sport teaches young adults how to handle failure and success."
+    },
+    {
+      word: "Athletic performance",
+      synonyms: ["Sporting capability", "physical output", "athletic prowess"],
+      translation: "Спортивные результаты / показатели",
+      example: "Proper nutrition directly impacts an athlete's overall athletic performance."
+    },
+    {
+      word: "Team-building activity",
+      synonyms: ["Group exercise", "collaborative sport", "team bonding practice"],
+      translation: "Упражнение / спорт на сплочение",
+      example: "Playing interactive team sports acts as a fantastic team-building activity."
+    },
+    {
+      word: "Cardiovascular endurance",
+      synonyms: ["Aerobic capacity", "stamina", "heart-lung endurance"],
+      translation: "Кардио-выносливость",
+      example: "Long-distance running is an effective way to boost cardiovascular endurance."
+    },
+    {
+      word: "Recreational activity",
+      synonyms: ["Leisure exercise", "casual pastime", "hobby sport"],
+      translation: "Досуговая / любительская активность",
+      example: "Cycling in the park is my favorite recreational activity on weekends."
+    },
+    {
+      word: "Sports facilities",
+      synonyms: ["Athletic amenities", "training venues", "gym infrastructure"],
+      translation: "Спортивные объекты / инфраструктура",
+      example: "Local authorities should invest more funds into modernizing sports facilities."
+    },
+    {
+      word: "Physical education (PE)",
+      synonyms: ["School athletics", "sports curriculum", "physical training"],
+      translation: "Уроки физкультуры",
+      example: "Physical education should be mandatory throughout all school grade levels."
+    },
+    {
+      word: "Professional athlete",
+      synonyms: ["Elite competitor", "pro sportsman", "seasoned athlete"],
+      translation: "Профессиональный спортсмен",
+      example: "A professional athlete must follow a strict discipline and diet regime."
+    },
+    {
+      word: "Sports injury",
+      synonyms: ["Athletic trauma", "muscle strain", "physical injury"],
+      translation: "Спортивная травма",
+      example: "Warming up before exercising greatly reduces the risk of sustaining a sports injury."
+    },
+    {
+      word: "Active lifestyle",
+      synonyms: ["Dynamic way of life", "health-conscious living", "outdoor lifestyle"],
+      translation: "Активный образ жизни",
+      example: "Adopting an active lifestyle improves both mental clarity and physical strength."
+    },
+    {
+      word: "Team spirit",
+      synonyms: ["Sense of camaraderie", "squad unity", "collective morale"],
+      translation: "Командный дух",
+      example: "Playing group sports fosters a strong team spirit among players."
+    },
+    {
+      word: "Extreme sports",
+      synonyms: ["Action sports", "high-risk athletics", "adventure sports"],
+      translation: "Экстремальные виды спорта",
+      example: "Extreme sports like skydiving appeal to people seeking an adrenaline rush."
+    },
+    {
+      word: "Health benefits",
+      synonyms: ["Physical advantages", "wellness gains", "health rewards"],
+      translation: "Польза для здоровья",
+      example: "The health benefits of daily walking are often greatly underestimated."
+    },
+    {
+      word: "Host a sporting event",
+      synonyms: ["Organize a tournament", "stage a championship", "venue a match"],
+      translation: "Проводить спортивное мероприятие",
+      example: "Hosting a sporting event like the Olympics boosts local tourism and economy."
+    },
+    {
+      word: "Overexertion",
+      synonyms: ["Physical exhaustion", "overtraining", "excessive strain"],
+      translation: "Чрезмерное физическое напряжение",
+      example: "Pushing yourself too hard in the gym can lead to painful muscle overexertion."
+    },
+    {
+      word: "Individual sport",
+      synonyms: ["Solo sport", "single-player discipline", "non-team activity"],
+      translation: "Индивидуальный вид спорта",
+      example: "Tennis can be played as an individual sport that relies entirely on self-reliance."
+    }
+  ],
+
+  "Hobbies & Collecting": [
+    {
+      word: "Leisure pursuit",
+      synonyms: ["Spare-time activity", "recreational pursuit", "casual pastime"],
+      translation: "Увлечение / занятие в свободное время",
+      example: "Photography is a rewarding leisure pursuit that encourages outdoor exploration."
+    },
+    {
+      word: "Creative outlet",
+      synonyms: ["Artistic expression", "creative channel", "emotional release"],
+      translation: "Творческая отдушина / канал для творчества",
+      example: "Painting serves as a great creative outlet for stress accumulated during work."
+    },
+    {
+      word: "Rare item",
+      synonyms: ["Scarce artifact", "hard-to-find piece", "sought-after item"],
+      translation: "Редкая вещь / дефицитный предмет",
+      example: "Collectors are often willing to spend small fortunes to acquire a rare item."
+    },
+    {
+      word: "Sense of accomplishment",
+      synonyms: ["Feeling of achievement", "satisfaction of completion", "pride"],
+      translation: "Чувство удовлетворения / свершения",
+      example: "Finishing a complex jigsaw puzzle gives a deep sense of accomplishment."
+    },
+    {
+      word: "Collector’s item",
+      synonyms: ["Collectible piece", "vintage relic", "memorabilia"],
+      translation: "Предмет коллекционирования / раритет",
+      example: "Old vinyl records have recently transformed into valuable collector’s items."
+    },
+    {
+      word: "Pass the time",
+      synonyms: ["Kill time", "occupy oneself", "while away the hours"],
+      translation: "Закоротать / провести время",
+      example: "Reading classic literature is my favorite way to pass the time on long train rides."
+    },
+    {
+      word: "Passionate enthusiast",
+      synonyms: ["Avid fan", "dedicated follower", "keen practitioner"],
+      translation: "Страстный любитель / фанат",
+      example: "He is a passionate enthusiast of vintage motorcycles and restores them himself."
+    },
+    {
+      word: "Sentimental value",
+      synonyms: ["Emotional significance", "personal worth", "nostalgic value"],
+      translation: "Сентиментальная ценность",
+      example: "This old pocket watch has little market value, but immense sentimental value to me."
+    },
+    {
+      word: "Therapeutic activity",
+      synonyms: ["Soothing pastime", "relaxing practice", "stress-relieving hobby"],
+      translation: "Терапевтическое / успокаивающее занятие",
+      example: "Gardening is widely recognized as a highly therapeutic activity for mental well-being."
+    },
+    {
+      word: "Niche hobby",
+      synonyms: ["Specialized pastime", "uncommon interest", "specific pursuit"],
+      translation: "Узкоспециализированное / редкое хобби",
+      example: "Collecting 19th-century maps is a niche hobby enjoyed by historical scholars."
+    },
+    {
+      word: "Hands-on hobby",
+      synonyms: ["Practical pastime", "manual craft", "physical hobby"],
+      translation: "Практическое хобби (делание руками)",
+      example: "Woodworking is a hands-on hobby that requires patience and precision."
+    },
+    {
+      word: "Thrill of the hunt",
+      synonyms: ["Excitement of searching", "joy of discovery", "pursuit rush"],
+      translation: "Азарт поиска (редких вещей)",
+      example: "Bargain hunters and antique collectors live for the thrill of the hunt."
+    },
+    {
+      word: "Intellectual stimulation",
+      synonyms: ["Mental engagement", "cognitive exercise", "brain stimulus"],
+      translation: "Интеллектуальная стимуляция",
+      example: "Playing chess provides excellent intellectual stimulation after a routine day."
+    },
+    {
+      word: "Time-consuming pursuit",
+      synonyms: ["Labour-intensive activity", "high-commitment hobby"],
+      translation: "Занятие, отнимающее много времени",
+      example: "Model building is a time-consuming pursuit that demands high concentration."
+    },
+    {
+      word: "Sense of community",
+      synonyms: ["Shared fellowship", "group belonging", "community spirit"],
+      translation: "Чувство общности / коллектива",
+      example: "Joining a local pottery club fosters a strong sense of community among members."
+    },
+    {
+      word: "Complete a collection",
+      synonyms: ["Round off a set", "assemble a full set", "gather all items"],
+      translation: "Собрать полную коллекцию",
+      example: "Finding the final rare coin allowed him to complete a collection he started in childhood."
+    },
+    {
+      word: "Escape from reality",
+      synonyms: ["Form of escapism", "mental retreat", "stress relief channel"],
+      translation: "Побег от реальности / отдушина",
+      example: "For many video gamers, virtual worlds offer a temporary escape from reality."
+    },
+    {
+      word: "Financial investment",
+      synonyms: ["Asset allocation", "speculative purchase", "value-holding buy"],
+      translation: "Финансовое вложение / инвестиция",
+      example: "Some high-end art collections are bought primarily as a financial investment."
+    },
+    {
+      word: "Broaden one’s horizons",
+      synonyms: ["Expand perspectives", "enrich one’s mind", "learn new things"],
+      translation: "Расширять кругозор",
+      example: "Learning to play a musical instrument helps broaden one’s horizons."
+    },
+    {
+      word: "Monopolize free time",
+      synonyms: ["Consume spare time", "dominate leisure hours"],
+      translation: "Поглощать всё свободное время",
+      example: "Careful not to let gaming monopolize your free time at the expense of studies."
+    }
+  ],
+
+  "Books & Reading": [
+    {
+      word: "Literary masterpiece",
+      synonyms: ["Classic work of art", "literary gem", "magnum opus"],
+      translation: "Литературный шедевр",
+      example: "Dostoevsky's \"Crime and Punishment\" is regarded as a true literary masterpiece."
+    },
+    {
+      word: "Voracious reader",
+      synonyms: ["Avid reader", "bookworm", "enthusiastic reader"],
+      translation: "Заядлый / страстный читатель",
+      example: "As a voracious reader, she finishes at least two novels every single week."
+    },
+    {
+      word: "Digital reading",
+      synonyms: ["E-reading", "reading on electronic devices", "screen reading"],
+      translation: "Чтение с электронных носителей",
+      example: "The popularity of digital reading has led to a decline in physical book sales."
+    },
+    {
+      word: "Page-turner",
+      synonyms: ["Gripping book", "unputdownable novel", "thrilling read"],
+      translation: "Книга, от которой невозможно оторваться",
+      example: "His latest detective thriller is an absolute page-turner from start to finish."
+    },
+    {
+      word: "Literary genre",
+      synonyms: ["Book category", "narrative style", "literary form"],
+      translation: "Литературный жанр",
+      example: "Science fiction is my favorite literary genre because it explores future possibilities."
+    },
+    {
+      word: "Compelling storyline",
+      synonyms: ["Captivating plot", "engaging narrative", "intriguing storyline"],
+      translation: "Захватывающий сюжет",
+      example: "A compelling storyline keeps the reader fully invested in the fate of the characters."
+    },
+    {
+      word: "Reading comprehension",
+      synonyms: ["Text understanding", "reading literacy", "textual analysis skills"],
+      translation: "Понимание прочитанного текста",
+      example: "Daily reading practice greatly improves children's reading comprehension."
+    },
+    {
+      word: "Character development",
+      synonyms: ["Character growth", "arc", "psychological depth of characters"],
+      translation: "Развитие / раскрытие персонажей",
+      example: "The novel is praised for its complex and realistic character development."
+    },
+    {
+      word: "Printed book",
+      synonyms: ["Paper book", "physical copy", "hard-copy book"],
+      translation: "Бумажная / печатная книга",
+      example: "Many book lovers still prefer the tactile feel of a printed book."
+    },
+    {
+      word: "Broaden vocabulary",
+      synonyms: ["Enrich lexicon", "expand word store", "build vocabulary"],
+      translation: "Расширять словарный запас",
+      example: "Reading diverse literature is the most natural way to broaden vocabulary."
+    },
+    {
+      word: "Intellectual enrichment",
+      synonyms: ["Mental stimulation", "cognitive enhancement", "mind growth"],
+      translation: "Интеллектуальное обогащение",
+      example: "Non-fiction books provide valuable knowledge and intellectual enrichment."
+    },
+    {
+      word: "Audiobooks",
+      synonyms: ["Spoken-word books", "audio literature", "narrated books"],
+      translation: "Аудиокниги",
+      example: "Audiobooks allow busy professionals to consume literature during their daily commute."
+    },
+    {
+      word: "Bestselling novel",
+      synonyms: ["Mass-market hit", "chart-topping book", "block-buster book"],
+      translation: "Роман-бестселлер",
+      example: "The bestselling novel was translated into over forty languages worldwide."
+    },
+    {
+      word: "Critical thinking",
+      synonyms: ["Analytical evaluation", "objective judgment", "mental agility"],
+      translation: "Критическое мышление",
+      example: "Analyzing complex literature fosters critical thinking skills in young students."
+    },
+    {
+      word: "Form of escapism",
+      synonyms: ["Way to escape reality", "mental getaway", "fantasy outlet"],
+      translation: "Способ ухода от реальности / отдушина",
+      example: "For many people, reading fantasy fiction acts as a pleasant form of escapism."
+    },
+    {
+      word: "Book adaptation",
+      synonyms: ["Screen adaptation", "film translation", "movie version"],
+      translation: "Экранизация книги",
+      example: "Film critics often argue that the original book is superior to its book adaptation."
+    },
+    {
+      word: "Bedtime reading",
+      synonyms: ["Late-night reading", "evening reading routine", "wind-down read"],
+      translation: "Чтение перед сном",
+      example: "A few minutes of bedtime reading helps calm the mind before sleep."
+    },
+    {
+      word: "Heavy reader",
+      synonyms: ["Frequent reader", "high-volume reader", "passionate booklover"],
+      translation: "Человек, который очень много читает",
+      example: "Being a heavy reader gives children a noticeable academic advantage at school."
+    },
+    {
+      word: "Fictional world",
+      synonyms: ["Imaginary realm", "literary universe", "constructed reality"],
+      translation: "Вымышленный / литературный мир",
+      example: "Fantasy authors spend years crafting intricate details of their fictional world."
+    },
+    {
+      word: "Value of literacy",
+      synonyms: ["Importance of reading", "textual literacy value", "literary education"],
+      translation: "Ценность грамотности и чтения",
+      example: "Educational campaigns aim to promote the value of literacy in rural areas."
+    }
+  ],
+
+  "Movies & Television": [
+    {
+      word: "Box-office hit",
+      synonyms: ["Blockbuster", "commercial success", "mega-hit"],
+      translation: "Фильм-бестселлер / кассовый успех",
+      example: "The latest superhero movie became an instant box-office hit worldwide."
+    },
+    {
+      word: "Binge-watching",
+      synonyms: ["Marathon viewing", "series gulping", "back-to-back watching"],
+      translation: "Просмотр «запоем» (серии одну за другой)",
+      example: "Streaming services encourage binge-watching by releasing entire seasons at once."
+    },
+    {
+      word: "Streaming platform",
+      synonyms: ["On-demand service", "digital video service", "OTT platform"],
+      translation: "Стриминговый сервис (Netflix, Prime)",
+      example: "Traditional TV channels are losing viewers to modern streaming platforms."
+    },
+    {
+      word: "Silver screen",
+      synonyms: ["Big screen", "cinema industry", "motion picture medium"],
+      translation: "Большой экран / кинематограф",
+      example: "Many actors dream of transitioning from theater to the silver screen."
+    },
+    {
+      word: "Cinematic experience",
+      synonyms: ["Immersive viewing", "theater experience", "big-screen immersion"],
+      translation: "Кинематографический опыт / впечатления",
+      example: "Watching action movies in IMAX provides an unmatched cinematic experience."
+    },
+    {
+      word: "Visual effects (VFX)",
+      synonyms: ["Computer-generated imagery (CGI)", "special effects", "digital effects"],
+      translation: "Визуальные / спецэффекты",
+      example: "Modern sci-fi films rely heavily on cutting-edge visual effects."
+    },
+    {
+      word: "Prime time",
+      synonyms: ["Peak viewing hours", "main broadcasting slot", "prime broadcast hours"],
+      translation: "Прайм-тайм (пиковое время просмотра)",
+      example: "Advertisers pay top dollar for commercial spots during prime time."
+    },
+    {
+      word: "Plot twist",
+      synonyms: ["Narrative surprise", "unexpected turn", "plot shocker"],
+      translation: "Неожиданный поворот сюжета",
+      example: "The final plot twist completely changed my perception of the main character."
+    },
+    {
+      word: "Film adaptation",
+      synonyms: ["Movie version", "screen translation", "cinematic remake"],
+      translation: "Экранизация",
+      example: "Fans were thrilled with the faithful film adaptation of their favorite fantasy novel."
+    },
+    {
+      word: "Star-studded cast",
+      synonyms: ["Ensemble cast", "celebrity-filled lineup", "all-star cast"],
+      translation: "Звездный актерский состав",
+      example: "The movie features a star-studded cast including several Oscar winners."
+    },
+    {
+      word: "Critical acclaim",
+      synonyms: ["High critical praise", "glowing reviews", "prestige approval"],
+      translation: "Признание критиков",
+      example: "Despite poor box-office sales, the indie film received widespread critical acclaim."
+    },
+    {
+      word: "Reality show",
+      synonyms: ["Unscripted television", "non-fiction show", "reality broadcast"],
+      translation: "Реалити-шоу",
+      example: "Critics argue that reality shows promote superficial values among teenagers."
+    },
+    {
+      word: "Cliffhanger ending",
+      synonyms: ["Suspenseful ending", "unresolved climax", "teaser finale"],
+      translation: "Финал на самом интересном месте",
+      example: "The season ended on a massive cliffhanger, leaving fans desperate for more."
+    },
+    {
+      word: "On-demand content",
+      synonyms: ["Custom viewing", "selectable media", "streaming media"],
+      translation: "Контент по запросу",
+      example: "Younger audiences prefer on-demand content over scheduled television broadcasts."
+    },
+    {
+      word: "Indie film",
+      synonyms: ["Independent movie", "low-budget cinema", "non-studio film"],
+      translation: "Независимое кино (инди)",
+      example: "Indie films often explore complex social themes ignored by mainstream studios."
+    },
+    {
+      word: "Motion picture",
+      synonyms: ["Feature film", "movie", "cinema production"],
+      translation: "Художественный фильм",
+      example: "The director won an award for best motion picture of the decade."
+    },
+    {
+      word: "Original soundtrack",
+      synonyms: ["Film score", "musical background", "movie OST"],
+      translation: "Оригинальный саундтрек",
+      example: "The emotional original soundtrack heightened the tension during the scene."
+    },
+    {
+      word: "Film festival",
+      synonyms: ["Cinema gala", "movie festival", "film exhibition"],
+      translation: "Кинофестиваль",
+      example: "The Cannes Film Festival showcases extraordinary works from around the globe."
+    },
+    {
+      word: "User-generated content",
+      synonyms: ["Amateur video", "platform content", "home-made media"],
+      translation: "Пользовательский контент (YouTube, TikTok)",
+      example: "Short-form user-generated content is gradually replacing traditional television."
+    },
+    {
+      word: "Age restriction",
+      synonyms: ["Motion picture rating", "content advisory", "age limit rating"],
+      translation: "Возрастное ограничение",
+      example: "The film carries a strict age restriction due to scenes of intense violence."
+    }
+  ],
+
+  "Family & Friends": [
+    {
+      word: "Nuclear family",
+      synonyms: ["Immediate family", "small family unit", "core family"],
+      translation: "Нуклеарная семья (родители и дети)",
+      example: "In urban areas, the nuclear family has largely replaced the extended household."
+    },
+    {
+      word: "Extended family",
+      synonyms: ["Kinship network", "multi-generational family", "relatives"],
+      translation: "Расширенная семья (включая бабушек, дядей и т.д.)",
+      example: "Holidays are a great occasion for the whole extended family to gather together."
+    },
+    {
+      word: "Upbringing",
+      synonyms: ["Raising", "rearing", "parental care", "nurturance"],
+      translation: "Воспитание",
+      example: "A loving upbringing plays a vital role in a child's emotional stability."
+    },
+    {
+      word: "Family bond",
+      synonyms: ["Familial ties", "kinship ties", "family cohesion"],
+      translation: "Семейные узы / связь",
+      example: "Shared traditions and regular meals help strengthen the family bond."
+    },
+    {
+      word: "Lifelong friend",
+      synonyms: ["Close friend", "bosom buddy", "companion for life"],
+      translation: "Друг на всю жизнь / верный друг",
+      example: "We met in primary school and have remained lifelong friends ever since."
+    },
+    {
+      word: "Generation gap",
+      synonyms: ["Age divide", "intergenerational difference", "age gap"],
+      translation: "Конфликт / разрыв поколений",
+      example: "Open communication is key to bridging the generation gap between parents and teens."
+    },
+    {
+      word: "Close-knit family",
+      synonyms: ["Tightly knit family", "united family", "cohesive unit"],
+      translation: "Сплоченная / дружная семья",
+      example: "Coming from a close-knit family means I always have someone to turn to for support."
+    },
+    {
+      word: "Mutual support",
+      synonyms: ["Reciprocal aid", "joint support", "mutual assistance"],
+      translation: "Взаимная поддержка",
+      example: "True friendship relies on mutual support through both good and bad times."
+    },
+    {
+      word: "Peer pressure",
+      synonyms: ["Social influence", "peer push", "group pressure"],
+      translation: "Давление со стороны сверстников",
+      example: "Teenagers often make impulsive decisions as a result of negative peer pressure."
+    },
+    {
+      word: "Role model",
+      synonyms: ["Exemplar", "figure of inspiration", "guidance model"],
+      translation: "Пример для подражания",
+      example: "My older sister has always been my biggest role model and source of advice."
+    },
+    {
+      word: "Breadwinner",
+      synonyms: ["Primary earner", "financial provider", "family provider"],
+      translation: "Кормилец семьи",
+      example: "Traditionally, the father was viewed as the main breadwinner of the household."
+    },
+    {
+      word: "Circle of friends",
+      synonyms: ["Social circle", "friend network", "group of peers"],
+      translation: "Круг друзей / общения",
+      example: "Moving to a new city forced her to build a completely new circle of friends."
+    },
+    {
+      word: "Child-rearing",
+      synonyms: ["Parenting", "raising children", "child nurturing"],
+      translation: "Воспитание детей (как процесс)",
+      example: "Both partners should share equal responsibility in modern child-rearing."
+    },
+    {
+      word: "Quality time",
+      synonyms: ["Meaningful time", "devoted personal time", "togetherness"],
+      translation: "Качественное время вместе",
+      example: "Parents should spend regular quality time with their kids despite busy schedules."
+    },
+    {
+      word: "Sense of belonging",
+      synonyms: ["Social acceptance", "feeling included", "group identity"],
+      translation: "Чувство принадлежности",
+      example: "Being part of a supportive group of friends gives teenagers a sense of belonging."
+    },
+    {
+      word: "Sibling rivalry",
+      synonyms: ["Brotherly/sisterly competition", "sibling conflict"],
+      translation: "Соперничество между братьями/сестрами",
+      example: "A bit of sibling rivalry is natural, but severe jealousy should be addressed."
+    },
+    {
+      word: "Shared interest",
+      synonyms: ["Common interest", "mutual passion", "joint hobby"],
+      translation: "Общий интерес / увлечение",
+      example: "Our long-lasting friendship is built on a shared interest in music and art."
+    },
+    {
+      word: "Dysfunctional family",
+      synonyms: ["Troubled home", "unstable household", "broken family"],
+      translation: "Неблагополучная семья",
+      example: "Growing up in a dysfunctional family can lead to psychological challenges later in life."
+    },
+    {
+      word: "Fair-weather friend",
+      synonyms: ["Unreliable friend", "fickle acquaintance", "superficial friend"],
+      translation: "Друг до первой беды (ненадежный)",
+      example: "He realized who his true friends were when all the fair-weather friends disappeared."
+    },
+    {
+      word: "Foster relationship",
+      synonyms: ["Nurture a bond", "cultivate friendship", "build connections"],
+      translation: "Взращивать / поддерживать отношения",
+      example: "It takes time and effort to foster strong relationships with your colleagues."
+    }
+  ],
+
+  "Celebrities & Famous People": [
+    {
+      word: "Public figure",
+      synonyms: ["Well-known personality", "prominent figure", "high-profile individual"],
+      translation: "Общественный деятель / публичная личность",
+      example: "Politicians and artists are public figures whose actions are constantly scrutinized."
+    },
+    {
+      word: "Media scrutiny",
+      synonyms: ["Press attention", "public surveillance", "media exposure"],
+      translation: "Пристальное внимание СМИ / прессы",
+      example: "Living under constant media scrutiny can lead to severe emotional stress for stars."
+    },
+    {
+      word: "Role model",
+      synonyms: ["Exemplar", "figure of inspiration", "positive influence"],
+      translation: "Пример для подражания",
+      example: "Celebrities should act as positive role models because young fans imitate them."
+    },
+    {
+      word: "Rise to fame",
+      synonyms: ["Ascent to stardom", "claim to fame", "emergence into the spotlight"],
+      translation: "Путь к славе / взлет популярности",
+      example: "Her sudden rise to fame happened right after her debut single went viral."
+    },
+    {
+      word: "High-profile lifestyle",
+      synonyms: ["Glamorous existence", "lavish living", "high-status life"],
+      translation: "Жизнь на виду / роскошный образ жизни",
+      example: "A high-profile lifestyle often comes at the steep price of losing personal privacy."
+    },
+    {
+      word: "Paparazzi culture",
+      synonyms: ["Intrusive photography", "tabloid journalism", "media intrusion"],
+      translation: "Культура папарацци / вмешательство прессы",
+      example: "Paparazzi culture frequently crosses boundaries into severe harassment."
+    },
+    {
+      word: "Brand ambassador",
+      synonyms: ["Celebrity endorser", "brand representative", "face of the brand"],
+      translation: "Амбассадор / лицо бренда",
+      example: "A famous athlete signing as a brand ambassador can boost product sales dramatically."
+    },
+    {
+      word: "In the spotlight",
+      synonyms: ["Under the public eye", "center of attention", "in the public view"],
+      translation: "В центре внимания / на виду у всех",
+      example: "Being constantly in the spotlight makes it challenging to maintain normal relationships."
+    },
+    {
+      word: "Overnight success",
+      synonyms: ["Sudden stardom", "instant sensation", "quick fame"],
+      translation: "Внезапный / мгновенный успех",
+      example: "While it seemed like an overnight success, she had actually been working hard for years."
+    },
+    {
+      word: "Sensationalist media",
+      synonyms: ["Tabloid press", "yellow journalism", "gossip outlets"],
+      translation: "Желтая пресса / скандальные СМИ",
+      example: "Sensationalist media outlets often exaggerate celebrity scandals to sell copies."
+    },
+    {
+      word: "Cultural icon",
+      synonyms: ["Pop icon", "legendary figure", "cultural symbol"],
+      translation: "Икона культуры / символ эпохи",
+      example: "Michael Jackson remains a global cultural icon decades after his peak."
+    },
+    {
+      word: "Public image",
+      synonyms: ["Persona", "public perception", "media image"],
+      translation: "Публичный имидж / репутация",
+      example: "Public relations agents work round-the-clock to maintain a positive public image for stars."
+    },
+    {
+      word: "Invasion of privacy",
+      synonyms: ["Intrusion into personal life", "privacy breach", "unwarranted intrusion"],
+      translation: "Вторжение в личную жизнь",
+      example: "Leaking private photos online is a clear invasion of privacy that deserves punishment."
+    },
+    {
+      word: "Endorsement deal",
+      synonyms: ["Sponsorship agreement", "commercial endorsement", "promotional contract"],
+      translation: "Рекламный контракт",
+      example: "Top athletes earn millions through lucrative endorsement deals with sports brands."
+    },
+    {
+      word: "Household name",
+      synonyms: ["Famous brand/person", "widely recognized figure", "universally known name"],
+      translation: "Общеизвестное имя / имя у всех на слуху",
+      example: "Through decades of hit movies, the actor became a household name across the globe."
+    },
+    {
+      word: "Fall from grace",
+      synonyms: ["Loss of status", "public disgrace", "fall from power"],
+      translation: "Потеря былого величия / падение репутации",
+      example: "His involvement in a bribery scandal caused a dramatic fall from grace."
+    },
+    {
+      word: "Fleeting fame",
+      synonyms: ["Short-lived stardom", "temporary popularity", "15 minutes of fame"],
+      translation: "Мимолетная слава",
+      example: "Reality TV stars often enjoy a period of fleeting fame before being forgotten."
+    },
+    {
+      word: "Cult of celebrity",
+      synonyms: ["Celebrity obsession", "star worship", "fan obsession"],
+      translation: "Культ личности / поклонение знаменитостям",
+      example: "Sociologists criticize the modern cult of celebrity for promoting superficial values."
+    },
+    {
+      word: "Philanthropic work",
+      synonyms: ["Charitable activity", "humanitarian effort", "charity work"],
+      translation: "Благотворительная деятельность",
+      example: "Many actors use their wealth to support environmental protection through philanthropic work."
+    },
+    {
+      word: "A-list celebrity",
+      synonyms: ["Megastar", "top-tier star", "Hollywood elite"],
+      translation: "Звезда первой величины / «A-lister»",
+      example: "The movie premiere was packed with A-list celebrities and international journalists."
+    }
+  ],
+
+  "Emotions & Memory": [
+    {
+      word: "Vivid memory",
+      synonyms: ["Sharp recollection", "clear memory", "crystal-clear recollection"],
+      translation: "Яркое / отчётливое воспоминание",
+      example: "I have a vivid memory of my first day at school as if it happened yesterday."
+    },
+    {
+      word: "Emotional roller coaster",
+      synonyms: ["Emotional turbulence", "mood swings", "erratic feelings"],
+      translation: "Эмоциональные горки",
+      example: "Preparing for university exams was an intense emotional roller coaster."
+    },
+    {
+      word: "Evoke memories",
+      synonyms: ["Trigger recollections", "awaken memories", "bring back memories"],
+      translation: "Вызывать воспоминания",
+      example: "The scent of fresh lavender never fails to evoke memories of my childhood."
+    },
+    {
+      word: "Long-term memory",
+      synonyms: ["Durable memory", "permanent memory store", "cognitive retention"],
+      translation: "Долговременная память",
+      example: "Factual information needs to be reviewed periodically to enter long-term memory."
+    },
+    {
+      word: "Emotional resilience",
+      synonyms: ["Psychological toughness", "mental adaptability", "emotional fortitude"],
+      translation: "Эмоциональная устойчивость / стойкость",
+      example: "Developing emotional resilience helps individuals overcome career setbacks."
+    },
+    {
+      word: "Fond memory",
+      synonyms: ["Cherished recollection", "heartwarming memory", "pleasant recollection"],
+      translation: "Тёплое / приятное воспоминание",
+      example: "Playing board games on rainy days remains one of my most fond memories."
+    },
+    {
+      word: "Emotional intelligence",
+      synonyms: ["EQ", "emotional awareness", "interpersonal sensitivity"],
+      translation: "Эмоциональный интеллект",
+      example: "High emotional intelligence allows leaders to resolve conflicts effectively."
+    },
+    {
+      word: "Memory loss",
+      synonyms: ["Cognitive decline", "amnesia", "fading memory"],
+      translation: "Потеря памяти / провалы в памяти",
+      example: "Severe stress can temporarily lead to short-term memory loss."
+    },
+    {
+      word: "Mixed feelings",
+      synonyms: ["Conflicting emotions", "ambivalent feelings", "bittersweet mood"],
+      translation: "Смешанные чувства / эмоции",
+      example: "I had mixed feelings about moving abroad: excitement for the future and sadness to leave home."
+    },
+    {
+      word: "Traumatic memory",
+      synonyms: ["Distressing memory", "painful recollection", "scarred memory"],
+      translation: "Травматическое воспоминание",
+      example: "Therapy can help people process and reduce the impact of a traumatic memory."
+    },
+    {
+      word: "Suppress emotions",
+      synonyms: ["Bottled-up feelings", "conceal emotions", "stifle feelings"],
+      translation: "Подавлять эмоции",
+      example: "Trying to suppress emotions often leads to increased stress in the long run."
+    },
+    {
+      word: "Distant memory",
+      synonyms: ["Faded memory", "dim recollection", "obscure memory"],
+      translation: "Смутное / далёкое воспоминание",
+      example: "My first family holiday has now become a vague, distant memory."
+    },
+    {
+      word: "Flashback",
+      synonyms: ["Sudden recollection", "intrusive memory", "vivid recall"],
+      translation: "Внезапное воспоминание / флешбэк",
+      example: "Hearing that old song gave me a sudden flashback to my high school years."
+    },
+    {
+      word: "Emotional wellbeing",
+      synonyms: ["Mental health", "psychological welfare", "emotional balance"],
+      translation: "Эмоциональное благополучие",
+      example: "Maintaining a work-life balance is crucial for overall emotional wellbeing."
+    },
+    {
+      word: "Memory lane",
+      synonyms: ["Nostalgic reflection", "walk down memory lane", "retrospective view"],
+      translation: "Поездка / прогулка по волнам памяти",
+      example: "Looking through old photo albums always feels like a walk down memory lane."
+    },
+    {
+      word: "Overwhelmed with emotion",
+      synonyms: ["Overpowered by feelings", "deeply moved", "overcome with emotion"],
+      translation: "Переполненный эмоциями",
+      example: "She was overwhelmed with emotion when her team won the championship."
+    },
+    {
+      word: "Short-term memory",
+      synonyms: ["Working memory", "immediate recall", "transient memory"],
+      translation: "Кратковременная память",
+      example: "Short-term memory allows us to hold information briefly while performing tasks."
+    },
+    {
+      word: "Outburst of anger",
+      synonyms: ["Emotional eruption", "fit of rage", "angry explosion"],
+      translation: "Вспышка гнева",
+      example: "An unexpected outburst of anger can damage personal relationships."
+    },
+    {
+      word: "Trigger an emotional response",
+      synonyms: ["Trigger a response", "prompt an emotion", "spark feelings"],
+      translation: "Вызвать реакцию / эмоцию",
+      example: "Certain smells can instantly trigger a strong emotional response."
+    },
+    {
+      word: "Nostalgic sentiment",
+      synonyms: ["Yearning for the past", "nostalgic feeling", "reflective warmth"],
+      translation: "Ностальгическое чувство",
+      example: "Old photographs often fill people with a deep nostalgic sentiment."
+    }
+  ]
+};
